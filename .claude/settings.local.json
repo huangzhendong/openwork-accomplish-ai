@@ -3,7 +3,14 @@
     "allow": [
       "Bash(pnpm typecheck:*)",
       "Bash(npm run typecheck:*)",
-      "Bash(npx tsc:*)"
+      "Bash(npx tsc:*)",
+      "Bash(npm run build:desktop:*)",
+      "Bash(npx pnpm run build:desktop:*)",
+      "Bash(npx pnpm install:*)",
+      "Bash(npx pnpm run:*)",
+      "Bash(node scripts/package.cjs:*)",
+      "Bash(npx electron-builder@latest --mac --publish never)",
+      "Bash(npx electron-builder:*)"
     ]
   }
 }
