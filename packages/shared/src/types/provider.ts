@@ -199,7 +199,7 @@ export const DEFAULT_PROVIDERS: ProviderConfig[] = [
         displayName: 'DeepSeek Chat (V3)',
         provider: 'deepseek',
         fullId: 'deepseek/deepseek-chat',
-        contextWindow: 64000,
+        contextWindow: 128000,
         supportsVision: false,
       },
       {
@@ -207,7 +207,7 @@ export const DEFAULT_PROVIDERS: ProviderConfig[] = [
         displayName: 'DeepSeek Reasoner (R1)',
         provider: 'deepseek',
         fullId: 'deepseek/deepseek-reasoner',
-        contextWindow: 64000,
+        contextWindow: 128000,
         supportsVision: false,
       },
     ],

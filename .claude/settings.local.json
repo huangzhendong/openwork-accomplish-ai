@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm typecheck:*)",
+      "Bash(npm run typecheck:*)",
+      "Bash(npx tsc:*)"
+    ]
+  }
+}

@@ -595,6 +595,25 @@ export async function generateOpenCodeConfig(): Promise<string> {
     console.log('[OpenCode Config] Z.AI Coding Plan provider configured with models:', Object.keys(zaiModels));
   }
 
+  // Add DeepSeek provider configuration with all supported models
+  const deepseekKey = getApiKey('deepseek');
+  if (deepseekKey) {
+    const deepseekModels: Record<string, { name: string; tools: boolean }> = {
+      'deepseek-chat': { name: 'DeepSeek Chat (V3)', tools: true },
+      'deepseek-reasoner': { name: 'DeepSeek Reasoner (R1)', tools: true },
+    };
+
+    providerConfig['deepseek'] = {
+      npm: '@ai-sdk/openai-compatible',
+      name: 'DeepSeek',
+      options: {
+        baseURL: 'https://api.deepseek.com',
+      },
+      models: deepseekModels,
+    };
+    console.log('[OpenCode Config] DeepSeek provider configured with models:', Object.keys(deepseekModels));
+  }
+
   const config: OpenCodeConfig = {
     $schema: 'https://opencode.ai/config.json',
     default_agent: ACCOMPLISH_AGENT_NAME,
